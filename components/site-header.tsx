@@ -6,6 +6,7 @@ const navigation = [
   { href: "/games", label: "Games" },
   { href: "/software", label: "Software" },
   { href: "/videos", label: "Videos" },
+  { href: "/demos", label: "Demos and Tutorials" },
   { href: "/about", label: "About" },
 ];
 
